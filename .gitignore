@@ -1,0 +1,27 @@
+# Local data files
+work/data/*
+!work/data/README.md
+
+# Spark output folders
+work/data/sleep_project_output/
+work/data/**/part-*
+work/data/**/_SUCCESS
+
+# Large files
+*.parquet
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local environment
+.venv/
+.env
+
+# System files
+.DS_Store
+
+# Local backup files
+*_backup.py
