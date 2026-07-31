@@ -6,6 +6,12 @@ This project uses Apache Spark to analyze nighttime noise complaints in New York
 
 The project combines NYC 311 noise complaint data with NYC yellow taxi trip data and NYC taxi zone lookup data. The taxi data is used as a second large dataset to compare nighttime noise patterns with late-night city activity.
 
+## Updated Final Focus
+
+Based on professor feedback, I narrowed the project to focus more directly on the NYC taxi zone dataset. The original version looked at broad borough-level nighttime noise patterns. The final version uses taxi zones to identify specific high-activity areas, then compares those areas with nighttime 311 noise complaint context.
+
+This makes the project more focused because the taxi zone lookup table allows taxi pickup activity to be studied by specific zone names instead of only by borough.
+
 ## Research Question
 
 Which NYC boroughs and nighttime hours show higher levels of possible sleep-disrupting noise, and how does this compare with late-night taxi activity?
