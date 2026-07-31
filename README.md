@@ -1,4 +1,4 @@
-# Nighttime Noise and Sleep Environment in NYC
+# Nighttime Noise and Taxi-Zone Activity in NYC
 
 ## Project Overview
 
@@ -14,7 +14,7 @@ This makes the project more focused because the taxi zone lookup table allows ta
 
 ## Research Question
 
-Which NYC boroughs and nighttime hours show higher levels of possible sleep-disrupting noise, and how does this compare with late-night taxi activity?
+Which high-activity NYC taxi zones show the most late-night taxi movement, and how do those patterns compare with borough-level nighttime 311 noise complaint patterns?
 
 ## Datasets Used
 
@@ -92,6 +92,8 @@ Input data:
 Output folder:
 
 - work/data/sleep_project_output/
+- work/10_zone_focused_sleep_project.py
+- work/final_zone_results_summary.md
 
 ## How to Run Locally
 
@@ -178,6 +180,26 @@ This suggests that the strongest sleep-disruption period in this sample is from 
 Manhattan had high noise complaints and very high taxi activity. Brooklyn had almost the same number of noise complaints as Manhattan, but much lower taxi activity.
 
 This suggests that nighttime noise is not only connected to taxi movement. Other possible factors include residential noise, loud music, parties, construction, neighborhood density, and general nightlife activity.
+
+## Final Cloud Evidence
+
+The cloud portion used AWS S3, Athena, and Glue.
+
+The repository includes:
+
+- cloud/05_cloud_zone_join.sql
+- cloud/cloud_final_join_output.txt
+- cloud/cloud_summary.md
+
+The cloud table count check returned:
+
+- taxi_zones: 265 rows
+- yellow_taxi_jan2024: 2,964,624 rows
+- noise_311_jan2024: 38,678 rows
+
+The final Athena query recreated the narrowed taxi-zone analysis in the cloud by joining yellow taxi trips, taxi zone lookup data, and 311 nighttime noise complaint context.
+
+EMR Serverless and the Spark notebook were not enabled. The Athena workgroup was configured with a 100 MB per-query scan cap for cost control. AWS resources were destroyed after the cloud evidence was saved.
 
 ## Limitations
 
