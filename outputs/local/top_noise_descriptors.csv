@@ -1,0 +1,84 @@
+borough,descriptor,complaint_count
+BROOKLYN,Loud Music/Party,2619
+MANHATTAN,Loud Music/Party,2545
+QUEENS,Loud Music/Party,1954
+BRONX,Loud Music/Party,1935
+BROOKLYN,Banging/Pounding,1248
+BRONX,Banging/Pounding,926
+MANHATTAN,Banging/Pounding,722
+QUEENS,Banging/Pounding,679
+MANHATTAN,Noise: Construction Before/After Hours (NM1),528
+MANHATTAN,Loud Talking,516
+BROOKLYN,Loud Talking,399
+QUEENS,Loud Talking,322
+BRONX,Loud Talking,233
+STATEN ISLAND,Loud Music/Party,192
+BROOKLYN,Noise: Construction Before/After Hours (NM1),178
+QUEENS,Car/Truck Music,160
+BROOKLYN,Car/Truck Music,148
+MANHATTAN,Car/Truck Music,141
+MANHATTAN,Engine Idling,104
+QUEENS,Noise: Construction Before/After Hours (NM1),98
+BRONX,Loud Television,90
+BRONX,Car/Truck Music,90
+BROOKLYN,Engine Idling,86
+MANHATTAN,Loud Television,85
+QUEENS,Engine Idling,80
+MANHATTAN,Other,78
+BROOKLYN,Car/Truck Horn,77
+BROOKLYN,Loud Television,76
+STATEN ISLAND,Banging/Pounding,60
+QUEENS,Loud Television,57
+MANHATTAN,Noise: Jack Hammering (NC2),56
+MANHATTAN,Car/Truck Horn,54
+BRONX,Noise: Construction Before/After Hours (NM1),40
+BRONX,Car/Truck Horn,39
+MANHATTAN,"Noise, Barking Dog (NR5)",39
+BROOKLYN,"Noise, Barking Dog (NR5)",38
+MANHATTAN,Noise: air condition/ventilation equipment (NV1),37
+BROOKLYN,Noise: Alarms (NR3),37
+QUEENS,Car/Truck Horn,36
+MANHATTAN,Noise: Construction Equipment (NC1),29
+MANHATTAN,Noise: Alarms (NR3),29
+STATEN ISLAND,Engine Idling,27
+STATEN ISLAND,Loud Talking,26
+QUEENS,Noise: Alarms (NR3),25
+BRONX,"Noise, Barking Dog (NR5)",25
+QUEENS,"Noise, Barking Dog (NR5)",23
+BRONX,Engine Idling,22
+BROOKLYN,Noise: air condition/ventilation equipment (NV1),17
+BROOKLYN,Noise: Construction Equipment (NC1),14
+BRONX,Noise: Alarms (NR3),14
+MANHATTAN,Noise: Private Carting Noise (NQ1),13
+STATEN ISLAND,Car/Truck Music,12
+QUEENS,Other,11
+STATEN ISLAND,Car/Truck Horn,11
+QUEENS,Noise: Private Carting Noise (NQ1),10
+QUEENS,Noise: Construction Equipment (NC1),10
+QUEENS,Noise: air condition/ventilation equipment (NV1),9
+BRONX,Noise: air condition/ventilation equipment (NV1),7
+BRONX,Noise: Construction Equipment (NC1),6
+QUEENS,Noise: Jack Hammering (NC2),6
+BROOKLYN,Noise: Jack Hammering (NC2),5
+QUEENS,Noise: Manufacturing Noise (NK1),5
+STATEN ISLAND,"Noise, Barking Dog (NR5)",4
+BRONX,Noise: Private Carting Noise (NQ1),4
+STATEN ISLAND,Noise: Private Carting Noise (NQ1),3
+BRONX,Noise: Jack Hammering (NC2),3
+STATEN ISLAND,Noise: Construction Before/After Hours (NM1),3
+BRONX,Noise:  lawn care equipment (NCL),2
+BRONX,Other,2
+BRONX,News Gathering,2
+BROOKLYN,Noise: Private Carting Noise (NQ1),2
+MANHATTAN,"Noise, Ice Cream Truck (NR4)",1
+STATEN ISLAND,Loud Television,1
+UNSPECIFIED,Banging/Pounding,1
+UNSPECIFIED,Loud Talking,1
+BROOKLYN,Other,1
+UNSPECIFIED,Loud Music/Party,1
+QUEENS,Noise:  lawn care equipment (NCL),1
+MANHATTAN,News Gathering,1
+STATEN ISLAND,Noise: Alarms (NR3),1
+MANHATTAN,NYPD,1
+BROOKLYN,Noise:  lawn care equipment (NCL),1
+BROOKLYN,"Noise, Other Animals (NR6)",1

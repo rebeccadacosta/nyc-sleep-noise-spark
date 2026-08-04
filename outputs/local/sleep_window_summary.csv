@@ -1,0 +1,18 @@
+sleep_window,borough,noise_complaint_count
+after_midnight,MANHATTAN,2128
+after_midnight,BROOKLYN,2066
+after_midnight,QUEENS,1523
+after_midnight,BRONX,1503
+after_midnight,STATEN ISLAND,158
+after_midnight,UNSPECIFIED,2
+early_morning,BROOKLYN,862
+early_morning,BRONX,674
+early_morning,MANHATTAN,665
+early_morning,QUEENS,633
+early_morning,STATEN ISLAND,49
+late_evening,MANHATTAN,2186
+late_evening,BROOKLYN,2019
+late_evening,QUEENS,1330
+late_evening,BRONX,1263
+late_evening,STATEN ISLAND,133
+late_evening,UNSPECIFIED,1

@@ -1,0 +1,16 @@
+zone_name,sleep_window,total_taxi_trips,total_borough_noise_context,avg_fare,avg_trip_distance
+Times Sq/Theatre District,late_evening,13907,2186,14.839159395636948,2.418730766490255
+Midtown Center,late_evening,9545,2186,13.746428209770041,2.2455611233471946
+Penn Station/Madison Sq West,late_evening,9394,2186,16.264507752830074,2.7097206793651742
+Upper East Side South,late_evening,7114,2186,12.92266251409035,2.160695876625387
+Times Sq/Theatre District,after_midnight,4498,2036,16.050076697084876,2.9788355729336113
+Penn Station/Madison Sq West,after_midnight,4487,2128,16.984665893693986,3.1884207828687567
+Upper East Side North,late_evening,3790,2186,12.783027662336831,2.1544641419410815
+Midtown Center,after_midnight,2893,2128,15.909227972729948,2.930304355547275
+Upper East Side South,after_midnight,2353,2119,12.841206008647665,2.161738409946549
+Penn Station/Madison Sq West,early_morning,2202,665,16.35209127446904,3.154863110984055
+Times Sq/Theatre District,early_morning,1891,665,32.31408991952068,7.261287336095179
+Upper East Side North,after_midnight,1119,2074,13.048959651190682,2.3508061057883363
+Midtown Center,early_morning,813,658,37.71366985772732,8.457363722212097
+Upper East Side South,early_morning,575,644,17.37778377911505,3.594717250637695
+Upper East Side North,early_morning,528,607,20.54450698071044,4.578182019013078
